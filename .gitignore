@@ -1,0 +1,54 @@
+# ============================
+# Unity generated folders
+# ============================
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]ser[S]ettings/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Dd]ocs/
+
+# ============================
+# Unity-generated files
+# ============================
+*.csproj
+*.sln
+*.unityproj
+*.boo
+
+# ============================
+# IDE / Editor
+# ============================
+.vs/
+.vscode/
+*.user
+*.userprefs
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# ============================
+# OS files
+# ============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============================
+# Packages (generated)
+# ============================
+/Packages/packages-lock.json
+
+# ============================
+# Project-specific
+# ============================
+[Pp]rojectSettings/*.sln
+[Aa]ssets/*.csproj
